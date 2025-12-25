@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kontakt | Daily Drive Technologies</title>
+    <meta name="description" content="Kontaktiraj nas za više detalja." />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="Početna">
+          <span class="brand-mark">DD</span>
+          <span class="brand-text">Daily Drive Technologies</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          aria-label="Otvori meni"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" data-nav>
+          <a href="index.html">Početna</a>
+          <a href="proizvodi.html">Proizvodi</a>
+          <a class="active" href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <h1>Kontakt</h1>
+        <p class="muted">
+          Pošalji nam par detalja o projektu i javićemo se sa konkretnim
+          predlogom.
+        </p>
+
+        <div class="two-col">
+          <form
+            class="form card"
+            id="contactForm"
+            method="POST"
+            action="https://formspree.io/f/xlgrqeob"
+          >
+            <!-- Zameni YOUR_FORM_ID svojim Formspree ID-jem.
+               Ako ne koristiš Formspree, vidi mailto fallback u app.js. -->
+
+            <div class="field">
+              <label for="name">Ime / Firma</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="npr. Marko / ACME d.o.o."
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="npr. marko@firma.com"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="topic">Tema</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>Izaberi…</option>
+                <option>Web / API razvoj</option>
+                <option>AI automatizacija</option>
+                <option>Održavanje / unapređenje postojećeg sistema</option>
+                <option>Konsalting</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="industry">Industrija</label>
+              <select id="industry" name="industry" required>
+                <option value="" selected disabled>Izaberi…</option>
+                <option>Retail</option>
+                <option>Healthcare</option>
+                <option>HR Management</option>
+                <option>Drugo</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Poruka</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Kratak opis: šta treba, rok, postojeći sistem, linkovi..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn" type="submit">Pošalji</button>
+              <span class="muted small" id="formHint"
+                >Odgovaramo u najkraćem roku.</span
+              >
+            </div>
+
+            <p
+              class="muted small"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+
+          <aside class="side-box">
+            <h3>Brzo, jasno, bez komplikacija</h3>
+            <ul class="bullets">
+              <li>Početna procena i predlog rešenja</li>
+              <li>Transparentan plan i prioriteti</li>
+              <li>Mobile-friendly pristup</li>
+              <li>AI alati za ubrzanje isporuke</li>
+            </ul>
+
+            <div class="contact-box">
+              <p class="muted small">Alternativno, možeš i direktno email:</p>
+              <a
+                class="btn btn-ghost btn-small"
+                href="mailto:hello@daily-drive.tech?subject=Upit%20-%20Daily%20Drive%20Technologies"
+              >
+                hello@daily-drive.tech
+              </a>
+              <p class="muted small">(Zameni email svojim pravim.)</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="muted small">
+          © <span data-year></span> Daily Drive Technologies
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Početna</a>
+          <a href="proizvodi.html">Proizvodi</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
